@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolan Driver App</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="shell" style="grid-template-columns: 1fr; max-width: 420px; margin: 0 auto;">
+    <main class="main" style="padding: 0.8rem;">
+      <header class="topbar" style="position: sticky; top: 0; z-index: 3;">
+        <div class="logo" style="margin:0;">
+          <img src="../assets/wolan-logo.svg" alt="Wolan logo" />
+          <div>
+            <h1 style="color:var(--text);">Driver App</h1>
+            <p>Rider R_045 • HUB_001</p>
+          </div>
+        </div>
+        <span class="status good">Available</span>
+      </header>
+
+      <section class="grid" style="grid-template-columns: repeat(1,1fr); margin-top:.8rem;">
+        <article class="card full">
+          <h3>Incoming Dispatch (00:47s)</h3>
+          <small>Pickup: Pioneer Mall • Dropoff: Ntinda Stage</small>
+          <ul class="clean" style="margin-top:0.6rem">
+            <li>Estimated earning: UGX 8,500</li>
+            <li>Declared package value: UGX 120,000</li>
+            <li>OTP required on delivery: Enabled</li>
+          </ul>
+          <div style="display:flex; gap:.6rem; margin-top:.8rem;">
+            <span class="badge">Accept</span>
+            <span class="badge" style="background:#ffe7ec;color:#b11d3b;">Reject</span>
+          </div>
+        </article>
+
+        <article class="card full">
+          <h3>Custody & Package Tracker</h3>
+          <table class="table">
+            <thead><tr><th>Step</th><th>State</th></tr></thead>
+            <tbody>
+              <tr><td>Scan package QR</td><td><span class="status good">Completed</span></td></tr>
+              <tr><td>Scan GPS tag ID</td><td><span class="status good">TAG_7781 linked</span></td></tr>
+              <tr><td>Divergence monitor</td><td><span class="status warn">Alert at 500m+</span></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card full">
+          <h3>Daily Earnings & COD</h3>
+          <small>22 deliveries • 20-hit bonus 70% complete</small>
+          <div class="progress" style="margin-top:.7rem"><span style="width:70%"></span></div>
+          <ul class="clean" style="margin-top:.8rem">
+            <li>Earnings today: UGX 128,000</li>
+            <li>Fine deductions: UGX 6,000</li>
+            <li>COD carried: UGX 780,000 / 1,000,000</li>
+          </ul>
+        </article>
+
+        <article class="card full">
+          <h3>Incident Report (within 5 min)</h3>
+          <small>Accident • Theft • Mechanical • Police Stop</small>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

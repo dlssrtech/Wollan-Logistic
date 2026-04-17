@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolan Merchant App</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="shell" style="grid-template-columns: 1fr; max-width: 430px; margin: 0 auto;">
+    <main class="main" style="padding: 0.8rem;">
+      <header class="topbar">
+        <div class="logo" style="margin:0;">
+          <img src="../assets/wolan-logo.svg" alt="Wolan logo" />
+          <div>
+            <h1 style="color:var(--text);">Merchant App</h1>
+            <p>Pioneer Mall Partner • M_120</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="grid" style="grid-template-columns: repeat(1,1fr); margin-top:.8rem;">
+        <article class="card full">
+          <h3>New Delivery Request</h3>
+          <small>Quick form with secret pickup code.</small>
+          <table class="table">
+            <tbody>
+              <tr><td>Customer Name</td><td>Input field</td></tr>
+              <tr><td>Phone Number</td><td>Input field</td></tr>
+              <tr><td>Address</td><td>Input field + map pin</td></tr>
+              <tr><td>Item + Declared Value</td><td>Textarea + numeric field</td></tr>
+              <tr><td>Order ID</td><td><span class="status good">Auto-generated</span></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card full">
+          <h3>Live Tracking (Dual)</h3>
+          <ul class="clean">
+            <li>Rider location + package location shown together</li>
+            <li>Delivery confirmation includes OTP and timestamp</li>
+            <li>Automatic delay notifications to merchant and customer</li>
+          </ul>
+        </article>
+
+        <article class="card full">
+          <h3>COD, Referrals & Tier</h3>
+          <table class="table">
+            <tbody>
+              <tr><td>COD Due Today</td><td>UGX 542,000</td></tr>
+              <tr><td>Payout Status</td><td><span class="status warn">Scheduled 8:00 PM</span></td></tr>
+              <tr><td>Tier</td><td><span class="status good">Priority</span></td></tr>
+              <tr><td>M2M Referrals</td><td>17 shops • UGX 62,500 earned</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
