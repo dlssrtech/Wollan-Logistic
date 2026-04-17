@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolan Admin Panel</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="../assets/wolan-logo.svg" alt="Wolan logo" />
+        <div>
+          <h1>Wolan Delivery</h1>
+          <p>Admin Panel • HUB_001</p>
+        </div>
+      </div>
+      <div class="nav-group">
+        <div class="nav-title">Operations</div>
+        <a class="nav-item active" href="#">Dashboard</a>
+        <a class="nav-item" href="#">Orders / Dispatch</a>
+        <a class="nav-item" href="#">Live Map + Dual Tracking</a>
+        <a class="nav-item" href="#">Drivers</a>
+        <a class="nav-item" href="#">Merchants</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-title">Business</div>
+        <a class="nav-item" href="#">COD & Finance</a>
+        <a class="nav-item" href="#">Reports</a>
+        <a class="nav-item" href="#">Settings</a>
+        <a class="nav-item" href="#">HQ Master View</a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2>Hub Command Dashboard</h2>
+          <p>Real-time delivery command center with rider + package separation alerts.</p>
+        </div>
+        <span class="badge">Multi-Hub Mode Enabled</span>
+      </header>
+
+      <section class="grid">
+        <article class="card kpi"><small>Deliveries Today</small><div class="value">92</div><div class="trend">↑ +14% vs yesterday</div></article>
+        <article class="card kpi"><small>On-time Rate</small><div class="value">96.2%</div><div class="trend">Target 95%</div></article>
+        <article class="card kpi"><small>Online Riders</small><div class="value">28</div><div class="trend">5 idle &gt; 10 min</div></article>
+        <article class="card kpi"><small>COD in Field</small><div class="value">UGX 4.3M</div><div class="trend">Alert at UGX 5M</div></article>
+
+        <article class="card wide">
+          <h3>Orders & Dispatch Flow</h3>
+          <table class="table">
+            <thead><tr><th>Order ID</th><th>Hub</th><th>Zone</th><th>Rider</th><th>Status</th><th>Dual Track</th></tr></thead>
+            <tbody>
+              <tr><td>HUB_001-00234</td><td>Pioneer</td><td>CBD</td><td>R_045</td><td><span class="status warn">Out for Delivery</span></td><td><span class="status good">Matched</span></td></tr>
+              <tr><td>HUB_001-00235</td><td>Pioneer</td><td>Nakawa</td><td>R_022</td><td><span class="status warn">At Hub</span></td><td><span class="status good">Matched</span></td></tr>
+              <tr><td>HUB_001-00236</td><td>Pioneer</td><td>Kawempe</td><td>R_031</td><td><span class="status bad">Mismatch Alert</span></td><td><span class="status bad">821m apart</span></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card side">
+          <h3>Daily Target Progress</h3>
+          <small>Goal 150 deliveries • Done 92</small>
+          <div class="progress" style="margin-top:.7rem"><span style="width:61%"></span></div>
+          <ul class="clean" style="margin-top:.8rem">
+            <li>Failed delivery rate: 2.7%</li>
+            <li>Avg Pickup→Delivery: 54 min</li>
+            <li>Avg Placement→Delivery: 68 min</li>
+          </ul>
+        </article>
+
+        <article class="card mid">
+          <h3>Security & Crisis Alerts</h3>
+          <ul class="clean">
+            <li>Rider gone dark: GPS inactive 16 minutes (R_031)</li>
+            <li>Tampered seal alert: package TAG_7781</li>
+            <li>Chain of custody break: pickup scan missing</li>
+            <li>COD threshold warning: R_019 at UGX 920,000</li>
+          </ul>
+        </article>
+
+        <article class="card mid">
+          <h3>Multi-Hub Control (HQ)</h3>
+          <table class="table">
+            <thead><tr><th>Hub</th><th>Deliveries</th><th>On Time</th><th>COD in Field</th></tr></thead>
+            <tbody>
+              <tr><td>HUB_001 Pioneer</td><td>92</td><td>96%</td><td>UGX 4.3M</td></tr>
+              <tr><td>HUB_002 Ntinda</td><td>77</td><td>93%</td><td>UGX 3.2M</td></tr>
+              <tr><td>HUB_003 Nakawa</td><td>68</td><td>89%</td><td>UGX 2.1M</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
